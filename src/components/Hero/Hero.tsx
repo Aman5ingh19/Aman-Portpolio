@@ -64,7 +64,7 @@ const Hero: React.FC = () => {
         </h1>
 
         <p ref={roleRef} className={styles.heroRole}>
-          Software Developer & Software Tester Based in Gurugram
+          Full Stack Developer
           <br />
           <span className={styles.heroTagline}>
             Building Scalable Web Applications & Intelligent Systems

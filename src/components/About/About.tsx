@@ -95,7 +95,7 @@ const About: React.FC = () => {
                 <div className={styles.profileBadge}>
                   <div className={styles.profileBadgeText}>
                     <span className={styles.statusDot}></span>
-                    <span>Software Dev & Tester</span>
+                    <span>Full Stack Developer</span>
                   </div>
                   <span className={styles.profileLocation}>Gurugram, IN</span>
                 </div>

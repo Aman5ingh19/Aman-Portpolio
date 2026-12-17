@@ -10,9 +10,9 @@ gsap.registerPlugin(ScrollTrigger);
 const PROJECTS = [
   {
     number: '01',
-    title: 'FixIt | Distributed Service Booking & Repair Platform',
-    description: 'Built a full-stack platform connecting customers with technicians for service bookings, job tracking, and real-time communication using Socket.IO. Implemented OAuth 2.0/OIDC authentication, Redis caching, and asynchronous processing with RabbitMQ (DLQ, retries) and Kafka event streaming. Integrated Razorpay Test Mode, Docker, Kubernetes with HPA, and GitHub Actions CI/CD.',
-    tech: ['React', 'Node.js', 'Express.js', 'PostgreSQL', 'Prisma', 'Redis', 'Socket.IO', 'RabbitMQ', 'Kafka', 'Docker', 'Kubernetes'],
+    title: 'FixIt | AI-Powered Distributed Service Booking & Repair Platform',
+    description: 'Built a full-stack service booking platform connecting customers with technicians, featuring service requests, job tracking, and real-time communication using Socket.IO. Integrated an Agentic AI assistant to help users navigate platform features and service booking workflows. Implemented OAuth 2.0/OIDC authentication, Redis caching, and asynchronous processing using RabbitMQ (DLQ, retries) and Kafka event streaming, along with Razorpay Test Mode, Docker, Kubernetes with HPA, and GitHub Actions CI/CD.',
+    tech: ['React', 'Node.js', 'Express.js', 'PostgreSQL', 'Prisma', 'Agentic AI', 'Redis', 'Socket.IO', 'RabbitMQ', 'Kafka', 'Docker', 'Kubernetes'],
     github: 'https://github.com/Aman5ingh19/FixIt',
     demo: 'https://fix-it-nu-sable.vercel.app/',
     image: '',
@@ -20,8 +20,8 @@ const PROJECTS = [
   {
     number: '02',
     title: 'MailGenius | AI-Powered Email Assistant & Intelligence Platform',
-    description: 'Developed an AI email assistant for professional reply generation, draft improvement, grammar correction, and tone analysis. Engineered multi-provider AI fallback using Gemini, Groq, and OpenRouter, with RAG-based semantic retrieval using Supabase pgvector. Integrated NextAuth.js, Redis rate limiting, Firebase push notifications, and Docker.',
-    tech: ['Next.js', 'React', 'Supabase', 'PostgreSQL', 'pgvector', 'Gemini', 'Redis', 'Firebase', 'Docker'],
+    description: 'Developed an AI-powered email assistant for professional reply generation, draft improvement, grammar correction, and tone analysis. Integrated LangChain and LangGraph for LLM orchestration and structured AI workflows, with multi-provider AI fallback using Gemini, Groq, and OpenRouter. Implemented RAG-based semantic email retrieval using Supabase pgvector, NextAuth.js authentication, Redis rate limiting, Firebase Cloud Messaging for push notifications, and Docker.',
+    tech: ['Next.js', 'React', 'Supabase', 'PostgreSQL', 'pgvector', 'LangChain', 'LangGraph', 'Gemini', 'Redis', 'Firebase', 'Docker'],
     github: 'https://github.com/Aman5ingh19/MailGenius---AI-Email-Assistant',
     demo: 'https://mail-genius-ai-email-assistant.vercel.app',
     image: '',
