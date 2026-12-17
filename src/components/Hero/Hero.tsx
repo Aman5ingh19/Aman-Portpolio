@@ -67,7 +67,7 @@ const Hero: React.FC = () => {
           Full Stack Developer
           <br />
           <span className={styles.heroTagline}>
-            Building Scalable Web Applications & Intelligent Systems
+            Building Scalable Web Applications & AI-Powered Solutions
           </span>
         </p>
 
